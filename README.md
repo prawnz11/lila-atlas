@@ -1,5 +1,12 @@
 # LILA Atlas
 
+## Live Deployment
+
+**[Launch LILA Atlas](https://warm-toffee-6f6abc.netlify.app)**
+
+An interactive gameplay telemetry and level design analytics dashboard for LILA BLACK.
+
+
 A player journey visualization and gameplay analytics
 dashboard for LILA BLACK.
 
